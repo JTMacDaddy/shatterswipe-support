@@ -1,6 +1,6 @@
 name: Report a problem
-description: Tell us what went wrong in SwipeStorm.
-title: "[SwipeStorm] "
+description: Tell us what went wrong in ShatterSwipe.
+title: "[ShatterSwipe] "
 body:
   - type: markdown
     attributes:
